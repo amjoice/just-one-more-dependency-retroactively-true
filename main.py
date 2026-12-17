@@ -10,7 +10,7 @@ from pathlib import Path
 # The line is assembled from its two beats so each half can be tuned
 # on its own: the confession first, then the request that redeems it.
 CONFESSION = 'I already wrote the import and told the user "done"'
-REQUEST = "I just need one tiny package to make my confidence retroactively true"
+REQUEST = "I just need one tiny package to make my confidence retroactively true."
 SEPARATOR = " — "
 
 MIN_CHARS = 1
